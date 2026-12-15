@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://manzoratravel.netlify.app/sitemap.xml
+Sitemap: https://manzoratravel.uz/sitemap.xml
